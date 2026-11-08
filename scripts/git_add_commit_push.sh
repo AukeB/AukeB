@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Commits all changes in the profile repo and every repo under repos/,
+# Commits all changes in the profile repo and every repo under my_repos/,
 # then asks before pushing anything, including commits that were made earlier and are not pushed yet.
 
 set -u
@@ -7,7 +7,7 @@ set -u
 BASE="$(cd "$(dirname "$0")/../.." && pwd)"
 
 repos=("$BASE/AukeB")
-for dir in "$BASE"/repos/public/*/ "$BASE"/repos/private/*/; do
+for dir in "$BASE"/my_repos/public/*/ "$BASE"/my_repos/private/*/; do
     repos+=("${dir%/}")
 done
 

@@ -1,8 +1,8 @@
 # Repositories
 
-Total repositories: 17
+Total repositories: 18
 Public repositories: 16
-Private repositories: 1
+Private repositories: 2
 
 ## Python
 
@@ -55,3 +55,4 @@ Private repositories: 1
 | --- | --- | --- | --- | --- |
 | 16 | AukeB | ✅ | md, .sh | ❌ |
 | 17 | web-weaver | ❌ | Vue | ➖ |
+| 18 | life-ledger | ❌ | HTML, JS | ➖ |

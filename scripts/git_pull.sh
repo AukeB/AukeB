@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Pulls the profile repo and every repo under repos/ (fast-forward only).
+# Pulls the profile repo and every repo under my_repos/ (fast-forward only).
 # Repos with local changes or diverged history are reported and left alone.
 
 set -u
@@ -7,7 +7,7 @@ set -u
 BASE="$(cd "$(dirname "$0")/../.." && pwd)"
 
 repos=("$BASE/AukeB")
-for dir in "$BASE"/repos/public/*/ "$BASE"/repos/private/*/; do
+for dir in "$BASE"/my_repos/public/*/ "$BASE"/my_repos/private/*/; do
     repos+=("${dir%/}")
 done
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Runs `uv sync` and then `uv lock` in every uv project in the profile repo and every repo under repos/.
+# Runs `uv sync` and then `uv lock` in every uv project in the profile repo and every repo under my_repos/.
 # A project is any directory with a pyproject.toml, including nested ones.
 # Repos without a pyproject.toml are skipped. A failure is reported and the script moves on to the next project.
 
@@ -9,9 +9,9 @@ set -u
 # Resolve the workspace root: this script lives in AukeB/scripts/, so two levels up is the Projects folder.
 BASE="$(cd "$(dirname "$0")/../.." && pwd)"
 
-# Build the list of repos to check: the profile repo first, then every folder under repos/public and repos/private.
+# Build the list of repos to check: the profile repo first, then every folder under my_repos/public and my_repos/private.
 repos=("$BASE/AukeB")
-for dir in "$BASE"/repos/public/*/ "$BASE"/repos/private/*/; do
+for dir in "$BASE"/my_repos/public/*/ "$BASE"/my_repos/private/*/; do
     # Strip the trailing slash so basename and path joins work cleanly.
     repos+=("${dir%/}")
 done

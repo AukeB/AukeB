@@ -2,6 +2,11 @@
 
 `my_project` in these instructions is a placeholder for the project's package name, so that this file can stay generic and project-agnostic.
 
+## Scope
+- Commands, Code conventions, Configuration conventions and Testing conventions are for Python projects: projects with a `pyproject.toml`.
+- A repo in another language, or a repo that is mainly data (such as `life-ledger`), has its own `CLAUDE.md` with its commands and conventions. Follow that file instead of the Python sections.
+- Security and Working style apply to every project.
+
 ## Commands
 - Install dependencies: `uv sync`
 - Run the app: `uv run python main.py`
@@ -115,5 +120,5 @@ features:
 - Tests must reach 100% line and branch coverage of `src/`. Check it with `uv run pytest --cov=src/<pkg> --cov-branch --cov-report=term-missing`. A change that drops coverage below 100% is not finished until the missing lines or branches are tested.
 
 ## Working style
-- Run `uv run pytest` and `uv run ruff check .` after code changes and report the results.
+- After code changes, run the project's checks and report the results. In Python projects that is `uv run pytest` and `uv run ruff check .`; other repos list their checks in their own `CLAUDE.md`.
 - Do not commit or push unless asked.

@@ -59,3 +59,5 @@
 | **university-courses-and-research** |  | No items |  |  |
 |  |  |  |  |  |
 | **web-weaver** |  | Finish website | Finish water_ripples implementation |  |
+|  |  |  |  |  |
+| **life-ledger** |  | Add more overviews |  |  |

@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Runs `make all` in every project that has both a makefile and a pyproject.toml.
-# Searches the profile repo and every repo under repos/, including nested projects.
+# Searches the whole Projects folder, including nested projects.
 # A failure is reported and the script moves on to the next project.
 
 # Stop on unset variables so typos are caught early. Failing commands are handled below.
