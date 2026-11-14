@@ -1,8 +1,8 @@
 # Repositories
 
-Total repositories: 18
+Total repositories: 19
 Public repositories: 16
-Private repositories: 2
+Private repositories: 3
 
 ## Python
 
@@ -27,32 +27,33 @@ Private repositories: 2
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | boom-tetris | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
 | 2 | docstring-tailor | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 3 | pdf-chef | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
-| 4 | pg-plonker | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
-| 5 | photo-merger | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
-| 6 | score-snatcher | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
-| 7 | skrt-pomp | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
-| 8 | spotify-genre-sorter | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
-| 9 | template-repo | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
+| 3 | page-peeker | ❌ | ✅ | ➖ | ❌ | ✅ | ✅ |
+| 4 | pdf-chef | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
+| 5 | pg-plonker | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
+| 6 | photo-merger | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
+| 7 | score-snatcher | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
+| 8 | skrt-pomp | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
+| 9 | spotify-genre-sorter | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
+| 10 | template-repo | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
 |  | ↳ main | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
 |  | ↳ pygame_grid_projects | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
 |  | ↳ pygame_projects | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
-| 10 | Tetris | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
-| 11 | tree-scaper | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
+| 11 | Tetris | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
+| 12 | tree-scaper | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
 
 ### Non-Standard Python
 
 | # | Repository | Public | Python | Mentioned in README |
 | --- | --- | --- | --- | --- |
-| 12 | algorithms-from-scratch | ✅ | ✅ | ✅ |
-| 13 | advent-of-code | ✅ | ✅ | ✅ |
-| 14 | notebooks | ✅ | ✅ | ✅ |
-| 15 | university-courses-and-research | ✅ | ✅ | ✅ |
+| 13 | algorithms-from-scratch | ✅ | ✅ | ✅ |
+| 14 | advent-of-code | ✅ | ✅ | ✅ |
+| 15 | notebooks | ✅ | ✅ | ✅ |
+| 16 | university-courses-and-research | ✅ | ✅ | ✅ |
 
 ## Other
 
 | # | Repository | Public | Language | Mentioned in README |
 | --- | --- | --- | --- | --- |
-| 16 | AukeB | ✅ | md, .sh | ❌ |
-| 17 | web-weaver | ❌ | Vue | ➖ |
-| 18 | life-ledger | ❌ | HTML, JS | ➖ |
+| 17 | AukeB | ✅ | md, .sh | ❌ |
+| 18 | web-weaver | ❌ | Vue | ➖ |
+| 19 | life-ledger | ❌ | HTML, JS | ➖ |
