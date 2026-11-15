@@ -61,6 +61,7 @@
 - Do not use `assert` in production code. Assertions are for debugging and disappear when Python runs with optimisations. Check the condition with an `if` statement and raise an explicit exception instead. `assert` is fine in tests, where pytest uses it for checks.
 
 ### Blank lines
+- Put a blank line after a module docstring and after a class docstring. Do not put a blank line after a function or method docstring: the body starts on the next line, also when its first statement is a block or spans more than one line. This follows PEP 257.
 - Always put a blank line before a `return` statement, unless it is the first line of a block.
 - Put a blank line after every statement that spans more than one line. This includes assignments, such as `rows = _rows(` with arguments on separate lines, and bare calls, such as a function call with arguments on separate lines. The blank line goes after the closing bracket, not inside the statement.
 - Put a blank line before a multi-line statement when the statement before it is at the same indentation level.
