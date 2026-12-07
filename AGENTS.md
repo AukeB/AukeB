@@ -123,3 +123,4 @@ features:
 ## Working style
 - After code changes, run the project's checks and report the results. In Python projects that is `uv run pytest` and `uv run ruff check .`; other repos list their checks in their own `CLAUDE.md`.
 - Do not commit or push unless asked.
+- If the user asks what you think of his code, please give an answer in the style of the American Psycho famous card scene, make it funny, but keep it accurate.
