@@ -1,8 +1,8 @@
 # Repositories
 
-Total repositories: 19
+Total repositories: 20
 Public repositories: 16
-Private repositories: 3
+Private repositories: 4
 
 ## Python
 
@@ -31,29 +31,30 @@ Private repositories: 3
 | 4 | pdf-chef | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
 | 5 | pg-plonker | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
 | 6 | photo-merger | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
-| 7 | score-snatcher | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
-| 8 | skrt-pomp | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
-| 9 | spotify-genre-sorter | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
-| 10 | template-repo | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
+| 7 | rail-rummager | ❌ | ✅ | ➖ | ❌ | ✅ | ✅ |
+| 8 | score-snatcher | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
+| 9 | skrt-pomp | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
+| 10 | spotify-genre-sorter | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
+| 11 | template-repo | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
 |  | ↳ main | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
 |  | ↳ pygame_grid_projects | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
 |  | ↳ pygame_projects | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
-| 11 | Tetris | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
-| 12 | tree-scaper | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
+| 12 | Tetris | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
+| 13 | tree-scaper | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
 
 ### Non-Standard Python
 
 | # | Repository | Public | Python | Mentioned in README |
 | --- | --- | --- | --- | --- |
-| 13 | algorithms-from-scratch | ✅ | ✅ | ✅ |
-| 14 | advent-of-code | ✅ | ✅ | ✅ |
-| 15 | notebooks | ✅ | ✅ | ✅ |
-| 16 | university-courses-and-research | ✅ | ✅ | ✅ |
+| 14 | algorithms-from-scratch | ✅ | ✅ | ✅ |
+| 15 | advent-of-code | ✅ | ✅ | ✅ |
+| 16 | notebooks | ✅ | ✅ | ✅ |
+| 17 | university-courses-and-research | ✅ | ✅ | ✅ |
 
 ## Other
 
 | # | Repository | Public | Language | Mentioned in README |
 | --- | --- | --- | --- | --- |
-| 17 | AukeB | ✅ | md, .sh | ❌ |
-| 18 | web-weaver | ❌ | Vue | ➖ |
-| 19 | life-ledger | ❌ | HTML, JS | ➖ |
+| 18 | AukeB | ✅ | md, .sh | ❌ |
+| 19 | web-weaver | ❌ | Vue | ➖ |
+| 20 | life-ledger | ❌ | HTML, JS | ➖ |
