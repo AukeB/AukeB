@@ -1,8 +1,8 @@
 # Repositories
 
-Total repositories: 20
+Total repositories: 21
 Public repositories: 16
-Private repositories: 4
+Private repositories: 5
 
 ## Python
 
@@ -25,36 +25,37 @@ Private repositories: 4
 
 | # | Repository | Public | Python | Mentioned in README | Released to PyPI | 100% coverage | Make all |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | boom-tetris | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
-| 2 | docstring-tailor | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 3 | page-peeker | ❌ | ✅ | ➖ | ❌ | ✅ | ✅ |
-| 4 | pdf-chef | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
-| 5 | pg-plonker | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
-| 6 | photo-merger | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
-| 7 | rail-rummager | ❌ | ✅ | ➖ | ❌ | ✅ | ✅ |
-| 8 | score-snatcher | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
-| 9 | skrt-pomp | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
-| 10 | spotify-genre-sorter | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
-| 11 | template-repo | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
+| 1 | blueprint-builder | ❌ | ✅ | ➖ | ❌ | ✅ | ✅ |
+| 2 | boom-tetris | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
+| 3 | docstring-tailor | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 4 | page-peeker | ❌ | ✅ | ➖ | ❌ | ✅ | ✅ |
+| 5 | pdf-chef | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
+| 6 | pg-plonker | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
+| 7 | photo-merger | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
+| 8 | rail-rummager | ❌ | ✅ | ➖ | ❌ | ✅ | ✅ |
+| 9 | score-snatcher | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
+| 10 | skrt-pomp | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
+| 11 | spotify-genre-sorter | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
+| 12 | template-repo | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
 |  | ↳ main | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
 |  | ↳ pygame_grid_projects | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
 |  | ↳ pygame_projects | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
-| 12 | Tetris | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
-| 13 | tree-scaper | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
+| 13 | Tetris | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
+| 14 | tree-scaper | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
 
 ### Non-Standard Python
 
 | # | Repository | Public | Python | Mentioned in README |
 | --- | --- | --- | --- | --- |
-| 14 | algorithms-from-scratch | ✅ | ✅ | ✅ |
-| 15 | advent-of-code | ✅ | ✅ | ✅ |
-| 16 | notebooks | ✅ | ✅ | ✅ |
-| 17 | university-courses-and-research | ✅ | ✅ | ✅ |
+| 15 | algorithms-from-scratch | ✅ | ✅ | ✅ |
+| 16 | advent-of-code | ✅ | ✅ | ✅ |
+| 17 | notebooks | ✅ | ✅ | ✅ |
+| 18 | university-courses-and-research | ✅ | ✅ | ✅ |
 
 ## Other
 
 | # | Repository | Public | Language | Mentioned in README |
 | --- | --- | --- | --- | --- |
-| 18 | AukeB | ✅ | md, .sh | ❌ |
-| 19 | web-weaver | ❌ | Vue | ➖ |
-| 20 | life-ledger | ❌ | HTML, JS | ➖ |
+| 19 | AukeB | ✅ | md, .sh | ❌ |
+| 20 | web-weaver | ❌ | Vue | ➖ |
+| 21 | life-ledger | ❌ | HTML, JS | ➖ |
